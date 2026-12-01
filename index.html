@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0B100E"><meta name="description" content="FARHAN FITNESS - Train smart. Stay consistent.">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css"><title>FARHAN FITNESS</title></head>
+<body>
+<header><div class="logo">FARHAN <b>FITNESS</b></div><div class="slogan">Train smart. Stay consistent.</div></header>
+<main>
+<section id="home" class="view on"></section>
+<section id="prog" class="view"></section>
+<section id="timer" class="view">
+ <h2>Chrono corde à sauter</h2>
+ <div class="ring"><div id="phase" class="phase">Prêt</div><div id="clock" class="clock">00:30</div><div id="cyc" class="cyc">Cycle 1 / 10</div></div>
+ <div class="set">
+  <label>Effort (s)<div class="step"><button data-k="e" data-d="-5">−</button><output id="v-e"></output><button data-k="e" data-d="5">+</button></div></label>
+  <label>Repos (s)<div class="step"><button data-k="r" data-d="-5">−</button><output id="v-r"></output><button data-k="r" data-d="5">+</button></div></label>
+  <label>Cycles<div class="step"><button data-k="c" data-d="-1">−</button><output id="v-c"></output><button data-k="c" data-d="1">+</button></div></label>
+ </div>
+ <div class="row"><button id="bGo" class="btn">Démarrer</button><button id="bReset" class="btn ghost">Réinitialiser</button></div>
+ <p id="tmsg" class="note">Échauffe-toi 5 min avant de commencer. Stoppe en cas de douleur ou de malaise.</p>
+</section>
+<section id="stats" class="view"></section>
+</main>
+<nav>
+ <button data-v="home" class="on"><i>⌂</i>Accueil</button><button data-v="prog"><i>▤</i>Programme</button>
+ <button data-v="timer"><i>◔</i>Chrono</button><button data-v="stats"><i>▮</i>Progression</button>
+</nav>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body></html>
